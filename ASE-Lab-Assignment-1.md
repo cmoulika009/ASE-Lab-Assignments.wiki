@@ -1,4 +1,4 @@
-                                               LAB ASSIGNMENT #1
+                                            LAB ASSIGNMENT #1
 
 1) UML Class diagram for the below scenario:
 
