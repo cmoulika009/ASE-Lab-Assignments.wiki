@@ -1,5 +1,5 @@
 
-                                                LAB ASSIGNMENT 1
+                                                     LAB ASSIGNMENT 1
 
 * Lab Assignment #1 mainly concentrates on usage of tools like GitHub, ZenHub, Creately, Visio etc.
 
