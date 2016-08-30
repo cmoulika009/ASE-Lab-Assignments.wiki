@@ -17,4 +17,4 @@
 
 * All the above details are documented in below link.
 
-    [Lab #1 Documentation](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Documentation/Lab%201/Lab%20Assignment%201.pdf)
+      [Lab #1 Documentation](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Documentation/Lab%201/Lab%20Assignment%201.pdf)
