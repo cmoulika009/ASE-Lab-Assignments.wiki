@@ -1,19 +1,20 @@
-                                            LAB ASSIGNMENT #1
 
-**1) UML Class diagram for the below scenario:**
+                                                LAB ASSIGNMENT 1
 
-Chat application:
-A user can create an account and add friends using their mobile number or email id. User can chat with any individual from his friends list, User can also create groups and invite his friends to join the group. In addition to that, media like images, video, location can be shared with friends and group.
+* Lab Assignment #1 mainly concentrates on usage of tools like GitHub, ZenHub, Creately, Visio etc.
 
-[Class Diagram](E:\UMKC Masters\ASE\Lab 1\Graphs\Iteration 1 Graph.JPG)
+* New repository **ASE-Lab-Assignments** is created in GitHub and this repository is cloned from remote to local machine.
 
-**2) Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.**
+* Class Diagram is created for **Chat Application Process** using Creately.
 
-![Iteration 1](E:\UMKC Masters\ASE\Lab 1\Graphs\Iteration 1 Graph.JPG)
+* Using both GitHub and Zenhub Board, 3 Milestones with 5 tasks each are created 
 
-![Iteration 2](E:\UMKC Masters\ASE\Lab 1\Graphs\Iteration 2 Graph.JPG)
+* Burndown graphs are generated for each Milestone.
 
-![Iteration 3](E:\UMKC Masters\ASE\Lab 1\Graphs\Iteration 3 Graph.JPG)
+* Under **ASE-Lab-Assignments** repository two folders Source and Documentation are created in local and the class diagrams and chats are place under Documentation folder.
 
-**3) Documentation for Class Diagram and analytics graph**
+* Again from local machine the changes are cloned to remote GitHub.
 
+* All the above details are documented in below link.
+
+    [Lab #1 Documentation](ASE-Lab-Assignments/Documentation/Lab 1/Lab Assignment 1.docx)
