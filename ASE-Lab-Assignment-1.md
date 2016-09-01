@@ -1,20 +1,18 @@
+                                            LAB ASSIGNMENT #1
+**1) UML Class diagram for the below scenario:**
 
-                                             LAB ASSIGNMENT 1
+Chat application: A user can create an account and add friends using their mobile number or email id. User can chat with any individual from his friends list; User can also create groups and invite his friends to join the group. In addition to that, media like images, video, location can be shared with friends and group.
 
-* Lab Assignment #1 mainly concentrates on usage of tools like GitHub, ZenHub, Creately, Visio etc.
+**2) Using ZenHub tool create a board, 3 iterations, at least 5 tasks and show the analytics graph.**
+* Under ASE-Lab-Assignments repository 3 milestones are created as Iteration 1, Iteration 2 and Iteration 3.
+* Each Milestone is created with Start Date and End Date.
+* Under each Milestone 5 tasks are created.
+* Each task is assigned to its respective pipelines such as New Issue, Icebox, Backlog, In-Progress, Review, Done and Closed.
+* Also each task is given a Story Point i.e. an estimate which is used measure the effort required to implement tasks.
 
-* New repository **ASE-Lab-Assignments** is created in GitHub and this repository is cloned from remote to local machine.
+* For each milestone burndown chart is generated which represents the work that is left verses time based on number of issues and its Story Points.
 
-* Class Diagram is created for **Chat Application Process** using Creately.
-
-* Using both GitHub and Zenhub Board, 3 Milestones with 5 tasks each are created 
-
-* Burndown graphs are generated for each Milestone.
-
-* Under **ASE-Lab-Assignments** repository two folders Source and Documentation are created in local and the class diagrams and chats are place under Documentation folder.
-
-* Again from local machine the changes are cloned to remote GitHub.
-
-* All the above details are documented in below link.
-
-      [Lab #1 Documentation](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Documentation/Lab%201/Lab%20Assignment%201.pdf)
+**3) Create GitHub Account. Create a repository in remote Github. Clone it to local machine.**
+* New repository ASE-Lab-Assignments is created in remote Github and is cloned to local machine.
+* Two folders Source and Documentation is created and the Lab-1 Assignment documentation is placed in Documentation folder.
+* All these changes done in local machine is cloned to remote GitHub.
