@@ -1,1 +1,36 @@
 # Lab Assignment 2
+_**Name: Moulika Chadalavada   
+Student id: 16234180    
+Class id: 8**_
+
+**Question 1:**
+Create a web application with at least 3 pages. 
+
+Login: Create 2 buttons login, register.
+* On clicking register button, page needs to transition to register page.
+* On clicking login, it navigates to home page.
+
+Register: Should have a form to take basic information from the user.
+
+Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.
+
+
+**Answer:**
+* A web application is created using BOOTSTRAP,ANGULAR-JS,HTML,CSS.
+* The below is the welcome page of the web application where the user can either Login/Register
+
+![Index](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Index.jpg)
+
+* Once the user clicks on login button the page is redirected to below login page.
+
+![Login](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Login.jpg)
+
+* If the user is not yet registered then user has to click either _**Click here to register**_ link in login page or _**Register**_ button in Welcome page.
+* Then the user will be redirected to below registration page.
+
+![Reg](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Registration.jpg)
+
+* Once the user fills all the valid details and clicks on **_Sign me Up!_** then the user is redirected to login page where he has to enter valid Username and Password.
+
+* Once the user click **_Sign In_** button in login page after filling valid username and password, he will be redirected to below home page.
+![Home](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Home.jpg)
