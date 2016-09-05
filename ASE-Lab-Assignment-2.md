@@ -33,4 +33,5 @@ Home: Home page should use external web service to mark Start and End Points usi
 * Once the user fills all the valid details and clicks on **_Sign me Up!_** then the user is redirected to login page where he has to enter valid Username and Password.
 
 * Once the user click **_Sign In_** button in login page after filling valid username and password, he will be redirected to below home page.
+
 ![Home](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Home.jpg)
