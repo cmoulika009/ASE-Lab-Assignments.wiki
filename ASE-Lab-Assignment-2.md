@@ -32,6 +32,10 @@ Home: Home page should use external web service to mark Start and End Points usi
 ![Reg](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Registration.jpg)
 
 * Once the user fills all the valid details and clicks on **_Sign me Up!_** then the user is redirected to login page where he has to enter valid Username and Password.
+* LocalStorage is used to store username and password details.
+
+![Local1](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Local%20Login.jpg)
+![Local2](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Local%20Storage.jpg)
 
 * Once the user click **_Sign In_** button in login page after filling valid username and password, he will be redirected to below home page.
 
