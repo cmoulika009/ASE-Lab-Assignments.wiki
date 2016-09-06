@@ -49,6 +49,9 @@ Home: Home page should use external web service to mark Start and End Points usi
 ![Home](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Home.jpg)
 
 * In the home page the user can enter starting and destination point to get direction on the google map.
+* Also the starting and destination point fields will be autocomplete.
+
+![Auto](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/AutoSearch.jpg)
 
 ![Map](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Map.jpg)
 
