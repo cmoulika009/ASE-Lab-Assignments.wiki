@@ -3,8 +3,15 @@ _**Name: Moulika Chadalavada
 Student id: 16234180    
 Class id: 8**_
 ***
+**Question 1:** Create Wireframes for Login,Register,Home Pages
 
-**Question 1:**
+**Answer:**
+
+![WF1](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/WF%20Login.jpg)
+![WF2](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/WF%20Reg.jpg)
+![WF3](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/WF%20Home.jpg)
+
+**Question 2:**
 Create a web application with at least 3 pages. 
 
 Login: Create 2 buttons login, register.
