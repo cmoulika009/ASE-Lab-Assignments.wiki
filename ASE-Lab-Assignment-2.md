@@ -48,6 +48,12 @@ Home: Home page should use external web service to mark Start and End Points usi
 
 ![Reg](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Registration.jpg)
 
+* If the user has not entered all the details in registration page then validation will be thrown to user to enter all the mandatory fields.
+![Reg Val](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Reg%20Validation.jpg) 
+
+* If the user has not entered username and password then validation will be thrown to user to enter all the mandatory fields.
+![Login Valid](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Login%20Validation.jpg)
+
 * Once the user fills all the valid details and clicks on **_Sign me Up!_** then the user is redirected to login page where he has to enter valid Username and Password.
 * LocalStorage is used to store username and password details.
 
