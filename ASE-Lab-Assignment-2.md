@@ -3,7 +3,7 @@ _**Name: Moulika Chadalavada
 Student id: 16234180    
 Class id: 8**_
 ***
-**Question 1:** Create Wireframes for Login,Register,Home Pages
+**Question 1:** **Create Wireframes for Login,Register,Home Pages**
 
 **Answer:**
 * **Welcome Page :** This is the wireframe for welcome page from where user can either Login/Register.
@@ -19,10 +19,11 @@ Class id: 8**_
 ![WF2](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/WF%20Reg.jpg)
 
 * **Home Page:** This is the wireframe for Home page where user can get directions and weather for source & destination points.
+
 ![WF3](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/WF%20Home.jpg)
 
 **Question 2:**
-Create a web application with at least 3 pages. 
+Create a web application with at least 3 pages.
 
 Login: Create 2 buttons login, register.
 * On clicking register button, page needs to transition to register page.
@@ -49,9 +50,11 @@ Home: Home page should use external web service to mark Start and End Points usi
 ![Reg](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Registration.jpg)
 
 * If the user has not entered all the details in registration page then validation will be thrown to user to enter all the mandatory fields.
+
 ![Reg Val](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Reg%20Validation.jpg) 
 
 * If the user has not entered username and password then validation will be thrown to user to enter all the mandatory fields.
+
 ![Login Valid](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Login%20Validation.jpg)
 
 * Once the user fills all the valid details and clicks on **_Sign me Up!_** then the user is redirected to login page where he has to enter valid Username and Password.
