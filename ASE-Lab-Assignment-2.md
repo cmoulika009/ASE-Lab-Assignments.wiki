@@ -6,9 +6,19 @@ Class id: 8**_
 **Question 1:** Create Wireframes for Login,Register,Home Pages
 
 **Answer:**
+* **Welcome Page :** This is the wireframe for welcome page from where user can either Login/Register.
+
+![Welcome](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/WF%20Welcome.jpg)
+
+* **Login Page:** This is the wireframe for Login page where user enters username and password and clicks Sign In button.
 
 ![WF1](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/WF%20Login.jpg)
+
+* **Registration Page:** This is the wireframe for Registration Page where new user can register with respective details.
+
 ![WF2](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/WF%20Reg.jpg)
+
+* **Home Page:** This is the wireframe for Home page where user can get directions and weather for source & destination points.
 ![WF3](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/WF%20Home.jpg)
 
 **Question 2:**
@@ -24,7 +34,7 @@ Home: Home page should use external web service to mark Start and End Points usi
 
 
 **Answer:**
-* A web application is created using BOOTSTRAP,ANGULAR-JS,HTML,CSS.
+* A web application is created using BOOTSTRAP,ANGULAR-JS,HTML,CSS,AJAX.
 * The below is the welcome page of the web application where the user can either Login/Register
 
 ![Index](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Index.jpg)
@@ -52,8 +62,6 @@ Home: Home page should use external web service to mark Start and End Points usi
 * Also the starting and destination point fields will be autocomplete.
 
 ![Auto](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/AutoSearch.jpg)
-
-![Map](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Map.jpg)
 
 * Once the user gives starting and ending point both the direction and weather will be displayed.
 
