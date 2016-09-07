@@ -22,8 +22,7 @@ Class id: 8**_
 
 ![WF3](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/WF%20Home.jpg)
 
-**Question 2:**
-Create a web application with at least 3 pages.
+**Question 2: Create a web application with at least 3 pages.**
 
 Login: Create 2 buttons login, register.
 * On clicking register button, page needs to transition to register page.
