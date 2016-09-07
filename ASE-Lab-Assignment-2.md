@@ -74,3 +74,5 @@ Home: Home page should use external web service to mark Start and End Points usi
 * Once the user gives starting and ending point both the direction and weather will be displayed.
 
 ![Weather](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-2/Documentation/Images/Weather.jpg)
+
+* Finally quality check of JavaScript files is performed in _**JSLint**_
