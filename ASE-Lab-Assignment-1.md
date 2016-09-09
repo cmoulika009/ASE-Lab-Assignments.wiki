@@ -1,4 +1,4 @@
-# LAB ASSIGNMENT 1
+<h1 align="center">LAB ASSIGNMENT 1</h1>
 
 **1) UML Class diagram for chat application**
 
