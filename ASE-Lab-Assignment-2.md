@@ -1,4 +1,4 @@
-# Lab Assignment 2
+<h1 align="center">Lab Assignment 2</h1>
 _**Name: Moulika Chadalavada   
 Student id: 16234180    
 Class id: 8**_
