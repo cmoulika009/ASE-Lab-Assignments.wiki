@@ -2,11 +2,9 @@
 <head>
 </head>
 <body>
-<h1 align="center">MUSIC FOR EVERYONE</h1>
-<p style="font-size: 30px"><b>Class Id:</b> 8<br/><b>Student Id:</b> 16234180<br/><b>Student Name:</b> Moulika Chadalavada<br/><b>Assignment 3:</b> MASHUP Application</br></p>
+<h1 align="center" style="font-family:cambria;">MUSIC FOR EVERYONE</h1>
+<p style="font-size: 30px"><b>Class Id:</b> 8<br/><b>Student Id:</b> 16234180<br/><b>Student Name:</b> Moulika Chadalavada</p>
 <hr/>
-</body>
-</html>
 
 ![Welcome](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-3-Mashup%20Application/Documentation/Images/Welcome.jpg)
 
@@ -28,4 +26,7 @@
 
 ![Spotify Login](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-3-Mashup%20Application/Documentation/Images/Creating%20Spotify%20Play%20List%20Login.jpg)
 
-https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-3-Mashup%20Application/Documentation/Images/Creating%20Spotify%20Play%20List%20Done.jpg
+![SDone](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-3-Mashup%20Application/Documentation/Images/Creating%20Spotify%20Play%20List%20Done.jpg)
+
+</body>
+</html>
