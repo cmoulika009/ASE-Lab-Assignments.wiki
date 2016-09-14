@@ -71,6 +71,7 @@
 ![Spotify Login](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-3-Mashup%20Application/Documentation/Images/Creating%20Spotify%20Play%20List%20Login.jpg)
 
 * If the user logged in successfully then the displayed playlist will be added in Spotify.
+
 ![SDone](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-3-Mashup%20Application/Documentation/Images/Creating%20Spotify%20Play%20List%20Done.jpg)
 
 </body>
