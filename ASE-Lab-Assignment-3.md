@@ -74,5 +74,8 @@
 
 ![SDone](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-3-Mashup%20Application/Documentation/Images/Creating%20Spotify%20Play%20List%20Done.jpg)
 
+* The code quality of the scripts is performed in JSLint.
+
+![JSLint](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-3-Mashup%20Application/Documentation/Images/JLint.jpg)
 </body>
 </html>
