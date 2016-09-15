@@ -6,7 +6,7 @@
 <p style="font-size: 30px"><b>Class Id:</b> 8<br/><b>Student Id:</b> 16234180<br/><b>Student Name:</b> Moulika Chadalavada</p>
 <hr/>
 <h3><b><u>Objective:</u></b></h3>
-<p>The main aim of this tutorial is to allow user to access application with Social logins (Facebook,Google,Twitter etc.) by using <b>OAuth 2.0</b> Service. Also to develop a <b>Mashup application</b> using at two Web Services.</p>
+<p>The main aim of this tutorial is to allow user to access application with Social logins (Facebook,Google,Twitter etc.) by using <b>OAuth 2.0</b> Service. Also to develop a <b>Mashup application</b> using atleast two Web Services.</p>
 <h3><b><u>API's Used:</u></b></h3>
 <p><b>Social Login:</b> Oauth,Google API,Facebook API<br/> <b>Mash Up:</b> Spotify Music API , Alchemy News API<br/></p>
 <h3><b><u>Languages/Software Used:</u></b></h3><p>WebStorm, HTML, CSS, JavaScript, Angular JS, AJAX, JLint, Bootstrap.
