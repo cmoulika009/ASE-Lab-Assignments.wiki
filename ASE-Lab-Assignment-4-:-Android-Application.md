@@ -9,8 +9,10 @@ Android is an open source and Linux-based Operating System for mobile devices su
 
 <h3 ALIGN="CENTER"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/android.jpg" alt="Android"></h3>
 
+<h3><b><u>API/Software Used:</u></b> Android Studio, Java, Clarifai API</h3>
+
 <h3><b><u>Description</u></b></h3>
-* This android application is about image recognition of the picture that is uploaded and to know more about the image in Wiki Page. 
+* This android application is about image recognition of the picture that is uploaded using **Clarifai Api** and to know more about the image in Wiki Page. 
 
 * When the image is uploaded and the property of image is recognized, the Wiki Page URL will be redirected to know more information about the image.
 
