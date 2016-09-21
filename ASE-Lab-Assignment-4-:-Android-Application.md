@@ -7,7 +7,7 @@ The main aim of this tutorial is to develop Android Application using Android St
 <h3><b><u>What is Android Application?</u></b></h3>
 Android is an open source and Linux-based Operating System for mobile devices such as smartphones and tablet computers. Android was developed by the **Open Handset Alliance**, led by Google, and other companies. It offers a unified approach to development of applications for mobile devices and these applications should be able to run on different devices.
 
-<h1 ALIGN="CENTER"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/android.jpg" alt="Android"></h1>
+<h3 ALIGN="CENTER"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/android.jpg" alt="Android"></h3>
 
 <h3><b><u>Description</u></b></h3>
 * This android application is about image recognition of the picture that is uploaded and to know more about the image in Wiki Page. 
@@ -18,10 +18,11 @@ Android is an open source and Linux-based Operating System for mobile devices su
 <h3 ALIGN="CENTER"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Home.png" alt="Android" height=400px> 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Login.png" alt="Android" height=400px></h3>
 
-* If the user has not entered any username/password the Login will be failed and validations will be thrown. Also login will be failed if the user has not entered valid email address.
+* If the user has not entered any username/password the Login will be failed and validations will be thrown. 
+
+* Also login will be failed if the user has not entered valid email address (Eg: Should contain '@' symbol).
 
 <h3 ALIGN="CENTER"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Login_Valid_Pwd.png" alt="Android" height=400px> 
-
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Login_Valid_Email.png" alt="Android" height=400px></h3>
 
 * If the user doesn't have an account, the he has to click on **'Click here to Login'**, then the user will be redirected to Registration Page.
