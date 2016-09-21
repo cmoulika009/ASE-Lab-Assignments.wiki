@@ -3,11 +3,12 @@
 <p style="font-size: 30px"><b>Class Id:</b> 8<br/><b>Student Id:</b> 16234180<br/><b>Student Name:</b> Moulika Chadalavada</p>
 <hr/>
 <h3><b><u>Objective</u></b></h3>
-The main aim of this tutorial is to develop Android Application using Android Studio.
+The main aim of this tutorial is to develop Android Application using Android Studio using API.This app should have a login page, on successful login it must take the user to the web service interaction page.
+
 <h3><b><u>What is Android Application?</u></b></h3>
 Android is an open source and Linux-based Operating System for mobile devices such as smartphones and tablet computers. Android was developed by the **Open Handset Alliance**, led by Google, and other companies. It offers a unified approach to development of applications for mobile devices and these applications should be able to run on different devices.
 
-<h3><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/android.jpg" alt="Android" hspace="60"></h3>
+<h3 align="center"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/android.jpg" alt="Android"></h3>
 
 <h3><b><u>API/Software Used:</u></b></h3> Android Studio, Java, Clarifai API
 
@@ -50,4 +51,10 @@ Android is an open source and Linux-based Operating System for mobile devices su
 
 <h3><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Wiki.png" alt="Android" height=400px hspace="60"> </h3>
 
+<h3><b><u>References</u></b></h3>
+<a href="http://stackoverflow.com">http://stackoverflow.com</a> 
+
+<a href="https://developer.clarify.io">https://developer.clarify.io</a>
+
+<a href="http://www.tutorialspoint.com/android/">http://www.tutorialspoint.com/android/</a>
 </BODY>
