@@ -2,7 +2,7 @@
 <H1 ALIGN="CENTER">ANDROID APPLICATION</H1>
 <p style="font-size: 30px"><b>Class Id:</b> 8<br/><b>Student Id:</b> 16234180<br/><b>Student Name:</b> Moulika Chadalavada</p>
 <hr/>
-<h3><b><u>Objective</u></b></h3>
+<h3><b><u>Objective:</u></b></h3>
 The main aim of this tutorial is to develop Android Application using Android Studio using API.This app should have a login page, on successful login it must take the user to the web service interaction page.
 
 <h3><b><u>What is Android Application?</u></b></h3>
@@ -12,7 +12,7 @@ Android is an open source and Linux-based Operating System for mobile devices su
 
 <h3><b><u>API/Software Used:</u></b></h3> Android Studio, Java, Clarifai API
 
-<h3><b><u>Description</u></b></h3>
+<h3><b><u>App Description:</u></b></h3>
 * This android application is about image recognition of the picture that is uploaded using **Clarifai Api** and to know more about the image in Wiki Page. 
 
 * When the image is uploaded and the property of image is recognized, the Wiki Page URL will be redirected to know more information about the image.
@@ -51,7 +51,9 @@ Android is an open source and Linux-based Operating System for mobile devices su
 
 <h3><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Wiki.png" alt="Android" height=400px hspace="60"> </h3>
 
-<h3><b><u>References</u></b></h3>
+<h3><b><u>References:</u></b></h3>
+ASE Tutorial-4
+
 <a href="http://stackoverflow.com">http://stackoverflow.com</a> 
 
 <a href="https://developer.clarify.io">https://developer.clarify.io</a>
