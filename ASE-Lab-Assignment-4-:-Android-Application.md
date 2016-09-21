@@ -10,23 +10,40 @@ Android is an open source and Linux-based Operating System for mobile devices su
 <h1 ALIGN="CENTER"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/android.jpg" alt="Android"></h1>
 
 <h3><b><u>Description</u></b></h3>
-This android application is about image recognition that is uploaded from device. Also once the image is uploaded and the name of image is recognized the Wiki Page URL will be redirected to know more information.
+* This android application is about image recognition that is uploaded from device. Also once the image is uploaded and the name of image is recognized the Wiki Page URL will be redirected to know more information.
 
-Once Image@Wiki app is opened the user is prompted with SignIn page where he has to enter email id and password for successful login.
+* Once Image@Wiki app is opened the user is prompted with SignIn page where he has to enter email id and password for successful login.
 <h3 ALIGN="CENTER"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Home.png" alt="Android" height=350px> 
 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Login.png" alt="Android" height=350px></h3>
 
-If the user has not entered any username/password the Login will be failed and validations will be thrown. Also login will be failed if the user has not entered valid email address.
+* If the user has not entered any username/password the Login will be failed and validations will be thrown. Also login will be failed if the user has not entered valid email address.
 
 <h3 ALIGN="CENTER"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Login_Valid_Pwd.png" alt="Android" height=350px> 
 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Login_Valid_Email.png" alt="Android" height=350px></h3>
 
-If the user doesn't have an account, the he has to click on **'Click here to Login'**, then the user will be redirected to Registration Page.
-The users enter Name,Email Id,Password and clicks on **'CREATE ACCOUNT'**. If the user has not entered all the details the registration will be failed and he cannot proceed further.
+* If the user doesn't have an account, the he has to click on **'Click here to Login'**, then the user will be redirected to Registration Page.
+
+* The users enter Name,Email Id,Password and clicks on **'CREATE ACCOUNT'**. If the user has not entered all the details the registration will be failed and he cannot proceed further.
 
 <h3 ALIGN="CENTER"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Registration.png" alt="Android" height=350px> 
 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Registration_Valid.png" alt="Android" height=350px></h3>
+
+* If the users enters all mandatory details in Login Page/Registration Page and clicks on Login he will be redirected to homepage.
+
+* In the home page the user is given an option to Upload Image, If he clicks on this button he will be asked to select a photo from gallery.
+
+<h3 ALIGN="CENTER"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Gallery%20Upload.png" alt="Android" height=350px> </h3>
+
+* Once the image is uploaded successfully the property name in the image is displayed. For example if Image of Lion is uploaded then in the app it is displayed as 'This is Lion'
+
+<h3 ALIGN="CENTER"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Lion_Image.png" alt="Android" height=350px>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Image%20Upload.png" alt="Android" height=350px>  </h3>
+
+* At the botton of the image a button **'Info'** is displayed, if this button is clicked then it will be redirected to the wiki-page of respective property.
+
+<h3 ALIGN="CENTER"><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-4-Android-Application/Documentation/Images/Wiki.png" alt="Android" height=350px> </h3>
+
 </BODY>
