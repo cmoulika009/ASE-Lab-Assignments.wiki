@@ -1,1 +1,8 @@
-ionic
+<BODY>
+<H1 ALIGN="CENTER">IONIC</H1>
+<p style="font-size: 30px"><b>Class Id:</b> 8<br/><b>Student Id:</b> 16234180<br/><b>Student Name:</b> Moulika Chadalavada</p>
+<hr/>
+<h3><b><u>Objective:</u></b></h3>
+The main aim of this tutorial is to develop a mashup application using Ionic Framework and also to write unit test cases for the developed application. The application should contain Login,Register and Home page.
+
+<h3><b><u>API's Used:</u></b></h3>
