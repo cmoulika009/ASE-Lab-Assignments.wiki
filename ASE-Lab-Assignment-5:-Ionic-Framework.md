@@ -48,7 +48,7 @@ If the user clicks on Search Friends, he will be redirected to a page where all 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/FriendsList.jpg" alt="Android" height=420px width=280px hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/FriendsDtls.jpg" alt="Android" height=420px width=280px hspace="30">
 
-In the side-menu if the user clicks on **Settings **he will be redirected to Settings page where he can either update account details or delete account. Also if the user clicks on **Logout** the session will close and he will be again redirected to home page.
+In the side-menu if the user clicks on **Settings** he will be redirected to Settings page where he can either update account details or delete account. Also if the user clicks on **Logout** the session will close and he will be again redirected to home page.
 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/SideMenu.jpg" alt="Android" height=420px width=280px hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Profile.jpg" alt="Android" height=420px width=280px hspace="30">
