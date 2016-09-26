@@ -19,7 +19,7 @@ This application contains mainly Login and Registration Page, Home Page where us
 
 Initially the user can Login /Register from Home Page. Once the user clicks on Login button he will be redirected to Login page, where user has to enter email id or password for successful login.
 
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/WebHome.jpg" alt="Android" height=420px width=280px hspace="60">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/WebHome.jpg" alt="Android" height=420px width=280px hspace="40">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/WebLogin.jpg" alt="Android" height=420px width=280px hspace="30">
 
 <h3><b><u>References:</u></b></h3>
