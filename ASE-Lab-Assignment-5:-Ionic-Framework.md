@@ -53,6 +53,10 @@ In the side-menu if the user clicks on **Settings** he will be redirected to Set
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/SideMenu.jpg" alt="Android" height=420px width=280px hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Profile.jpg" alt="Android" height=420px width=280px hspace="30">
 
+The below are few test cases that are executed on the application using Karma.
+
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/TestCases.jpg" "alt="Android">
+
 <h3><b><u>References</u></b></h3>
 ASE Tutorial-5
 
