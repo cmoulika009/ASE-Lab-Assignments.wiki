@@ -21,8 +21,15 @@ This application contains mainly Login and Registration Page, Home Page where us
 
 Initially the user can Login /Register from Home Page. Once the user clicks on Login button he will be redirected to Login page, where user has to enter email id or password for successful login.
 
+Web View:
+
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/WebHome.jpg" alt="Android" height=420px width=280px hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/WebLogin.jpg" alt="Android" height=420px width=280px hspace="30">
+
+Android View:
+
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Android%20Home.jpg" alt="Android" height=420px width=250px hspace="20">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Android%20Login.jpg" alt="Android" height=420px width=250px hspace="30">
 
 In the **login page** if the user has not entered any values or entered **invalid email id** then the validation will be thrown to user.
 
@@ -31,8 +38,14 @@ In the **login page** if the user has not entered any values or entered **invali
 
 New users can register from home page or login page **(New Users Register Here)**. The user can to enter Name,Email Id,Password for successful user creation. If the user has not entered any details then validation will be thrown.
 
+Web View:
+
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/WebReg.jpg" alt="Android" height=420px width=280px hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/WebRegNull.jpg" alt="Android" height=420px width=280px hspace="30">
+
+Android View:
+
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Android%20Reg.jpg" alt="Android" height=420px width=250px hspace="20">
 
 If the user has selected already existing email id the validation will be thrown, to select other email id.
 
@@ -40,18 +53,40 @@ If the user has selected already existing email id the validation will be thrown
 
 Once the user logs in successfully then he will be redirected to Home page where the user can search/add new friends. If the user clicks on **Add New Friends**, by entering friends details he can add new friends.
 
+Web View:
+
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Home.jpg" alt="Android" height=420px width=280px hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/NewFriend.jpg" alt="Android" height=420px width=280px hspace="30">
 
+Android View:
+
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Android%20Hm.jpg" alt="Android" height=420px width=250px hspace="20">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Android%20New%20Friend.jpg" alt="Android" height=420px width=250px hspace="30">
+
+
 If the user clicks on Search Friends, he will be redirected to a page where all his friends list will be displayed with their availability status.Also if the user wants to get details of single user he has to click on particular friends name, where he will be redirected to a page from which he can call/message/send email to friends.   
+
+Web View:
 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/FriendsList.jpg" alt="Android" height=420px width=280px hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/FriendsDtls.jpg" alt="Android" height=420px width=280px hspace="30">
 
+Android View:
+
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Android%20Serach.jpg" alt="Android" height=420px width=250px hspace="20">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Android%20Each%20Friend.jpg" alt="Android" height=420px width=250px hspace="30">
+
 In the side-menu if the user clicks on **Settings** he will be redirected to Settings page where he can either update account details or delete account. Also if the user clicks on **Logout** the session will close and he will be again redirected to home page.
+
+Web View:
 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/SideMenu.jpg" alt="Android" height=420px width=280px hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Profile.jpg" alt="Android" height=420px width=280px hspace="30">
+
+Android View:
+
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Android%20Menu.jpg" alt="Android" height=420px width=250px hspace="20">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Android%20Profile.jpg" alt="Android" height=420px width=250px hspace="30">
 
 The below are few test cases that are executed on the application using Karma.
 
