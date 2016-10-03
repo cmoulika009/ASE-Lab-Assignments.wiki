@@ -92,6 +92,7 @@ The below are few test cases that are executed on the application using Karma.
 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/TestCases.jpg" "alt="Android">
 
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/karma.JPG" "alt="Android">
 <h3><b><u>References</u></b></h3>
 ASE Tutorial-5
 
