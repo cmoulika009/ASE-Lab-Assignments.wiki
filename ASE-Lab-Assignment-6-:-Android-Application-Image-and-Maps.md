@@ -18,8 +18,9 @@ Google Maps API, Android Studio
 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Capture-1.png" alt="Android" height=400px width=250px hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Capture-2.png" alt="Android" height=400px width=250px hspace="30">
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Capture-2.png" alt="Android" height=400px width=250px hspace="30">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Reg%20Cap%20View.png" alt="Android" height=400px width=250px hspace="30">
 
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Capture-1.png" alt="Android" height=400px width=250px hspace="20">
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Capture-2.png" alt="Android" height=400px width=250px hspace="30">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Gallery.png" alt="Android" height=400px width=250px hspace="20">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Gallery-1.png" alt="Android" height=400px width=250px hspace="30">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Gallery%20Reg.png" alt="Android" height=400px width=250px hspace="30">
 
