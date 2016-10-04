@@ -23,8 +23,8 @@ If the user doesn't have account then he has to click on **'Click here to regist
 If the user selects **Take Photo** then he can capture image using Camera as show below and the same can be viewed in Registration Page. The captured image will be stored in Local Library Storage also.
 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Capture-1.png" alt="Android" height=400px width=250px>
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Capture-2.png" alt="Android" height=400px width=250px hspace="15">
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Reg%20Cap%20View.png" alt="Android" height=400px width=250px hspace="15">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Capture-2.png" alt="Android" height=400px width=250px hspace="5">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Reg%20Cap%20View.png" alt="Android" height=400px width=250px hspace="5">
 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Gallery.png" alt="Android" height=400px width=250px hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Gallery-1.png" alt="Android" height=400px width=250px hspace="30">
