@@ -29,7 +29,7 @@ If the user selects **Take Photo** then he can capture image using Camera as sho
 
 Once the image is captured it will be displayed in Sign Up page as shown below.
 
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Reg%20Cap%20View.png" alt="Android" height=420px width=280px hspace="20">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Reg%20Cap%20View.png" alt="Android" height=440px width=280px hspace="20">
 
 If the **Choose from Library** is opted then the image can be selected from Gallery as shown below.
 
@@ -42,7 +42,7 @@ If the **Choose from Library** is opted then the image can be selected from Gall
 
 The selected image from Gallery will be displayed on signup page as shown below.
  
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Gallery%20Reg.png" alt="Android" height=420px width=280px hspace="20">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Gallery%20Reg.png" alt="Android" height=440px width=280px hspace="20">
 
 Once Image is selected either by using Camera/Gallery, then all the details such as Name,Email,Password and Address has to be entered before clicking on **'Sign Up'**. The Address field is either auto-filled (if GPS is on) or any manual address can be selected. Once Sign Up button is clicked then it will be redirected to Home page that contain Google Map with Marked location as the Address selected in Signup page. Also at the marker the image that is selected during registration will be displayed as shown below. Location Manager is used to display the selected address on Google Maps based on Latitude and Longitude of the Address.
 
