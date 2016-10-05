@@ -48,9 +48,9 @@ Once Image is selected either by using Camera/Gallery, then all the details such
 
 **Auto-Filling Address:**
 
-     locationManager = (LocationManager) this.getSystemService(Context.LOCATION_SERVICE);
-     latitute = locationManager.getLastKnownLocation(LocationManager.GPS_PROVIDER).getLatitude();
-     longitude = locationManager.getLastKnownLocation(LocationManager.GPS_PROVIDER).getLongitude();
+ locationManager = (LocationManager) this.getSystemService(Context.LOCATION_SERVICE);
+ latitute = locationManager.getLastKnownLocation(LocationManager.GPS_PROVIDER).getLatitude();
+ longitude = locationManager.getLastKnownLocation(LocationManager.GPS_PROVIDER).getLongitude();
 
 The below are the two screenshots of Map Location for image selected from Gallery and the image captured in Camera with different Addresses.
 
