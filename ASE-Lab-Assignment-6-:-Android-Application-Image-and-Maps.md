@@ -22,9 +22,9 @@ If the user doesn't have account then he has to click on **'Click here to regist
 
 If the user selects **Take Photo** then he can capture image using Camera as show below and the same will be stored in Local Storage also. 
 
-_**Intent intent = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);**_
-
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Capture-1.png" alt="Android" height=420px width=250px  hspace="20">
+                    Intent intent = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
+                    
+<br/><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Capture-1.png" alt="Android" height=420px width=250px  hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Capture-2.png" alt="Android" height=420px width=250px hspace="30">
 
 Once the image is captured it will be displayed in Sign Up page as shown below.
@@ -33,15 +33,33 @@ Once the image is captured it will be displayed in Sign Up page as shown below.
 
 If the **Choose from Library** is opted then the image can be selected from Gallery as shown below.
 
-_**Intent intent = new Intent(Intent.ACTION_PICK,android.provider.MediaStore.Images.Media.EXTERNAL_CONTENT_URI);**_
+                    Intent intent = new Intent(
+                            Intent.ACTION_PICK,
+                            android.provider.MediaStore.Images.Media.EXTERNAL_CONTENT_URI);
 
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Gallery.png" alt="Android" height=420px width=250px hspace="20">
+<br/><img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Gallery.png" alt="Android" height=420px width=250px hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Gallery-1.png" alt="Android" height=420px width=250px hspace="30">
 
 The selected image from Gallery will be displayed on signup page as shown below.
  
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Gallery%20Reg.png" alt="Android" height=420px width=250px hspace="20">
 
-Once Image is selected either by using Camera/Gallery, then all the details such as Name,Email,Password and Address has to be entered before clicking on **'Sign Up'**. Once Sign Up button is clicked then it will be redirected to Home page that contain Google Map with Marked location that is entered in Address field during Signup. Also at the marker the image that is selected during registration will be displayed as shown below. Location Manager is used to display the selected address on Google Maps based on Latitude and Longitude of the Address.
+Once Image is selected either by using Camera/Gallery, then all the details such as Name,Email,Password and Address has to be entered before clicking on **'Sign Up'**. The Address field is either auto-filled (if GPS is on) or any manual address can be selected. Once Sign Up button is clicked then it will be redirected to Home page that contain Google Map with Marked location as the Address selected in Signup page. Also at the marker the image that is selected during registration will be displayed as shown below. Location Manager is used to display the selected address on Google Maps based on Latitude and Longitude of the Address.
+
+**Auto-Filling Address:**
+
+        locationManager = (LocationManager) this.getSystemService(Context.LOCATION_SERVICE);
+        latitute = locationManager.getLastKnownLocation(LocationManager.GPS_PROVIDER).getLatitude();
+        longitude = locationManager.getLastKnownLocation(LocationManager.GPS_PROVIDER).getLongitude();
+
+The below are the two screenshots of Map Location for image selected from Gallery and the image captured in Camera with different Addresses.
 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Maps%20Location-1.png" alt="Android" height=420px width=250px hspace="20">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Maps%20Location-2.png" alt="Android" height=420px width=250px hspace="30">
+
+<h3><b><u>Refrences</u></b></h3>
+ASE Tutorial-6
+
+<a href="http://stackoverflow.com">http://stackoverflow.com</a> 
+
+<a href="https://console.developers.google.com/">https://console.developers.google.com/</a>
