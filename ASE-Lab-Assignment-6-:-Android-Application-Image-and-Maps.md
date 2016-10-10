@@ -10,7 +10,13 @@ Google Maps API, Android Studio
 
 <h3><b><u>Application Description</u></b></h3> 
 
-The application Location@Image basically contains Login,Registration and Home page. In the Login page the user can Login by giving Email-id and Password.
+The application Location@Image basically contains Login,Registration and Home page. 
+
+<h4><b><u>Wireframes</u></b></h4> 
+
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Android%20Login1.jpg" alt="Android" height=420px width=250px hspace="20">
+
+In the Login page the user can Login by giving Email-id and Password.
 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Android%20Icon.png" alt="Android" height=420px width=250px hspace="20">
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-6-Android-Picture-and-Map/Documentation/Images/Login%20Page.png" alt="Android" height=420px width=250px hspace="30">
