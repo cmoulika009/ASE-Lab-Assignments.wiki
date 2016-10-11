@@ -19,6 +19,10 @@ The application **my@ConnectFriends** is a Chat Application where user can add f
 
 This application contains mainly Login and Registration Page, Home Page where user can manage Friends. The in-detail view of application is explained below.
 
+<h4><b><u>Wireframes</u></b></h4> 
+
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-5-Ionic-Framework/Documentation/Android%20Login%20(2).jpg" alt="Android" hspace="20">
+
 Initially the user can Login /Register from Home Page. Once the user clicks on Login button he will be redirected to Login page, where user has to enter email id or password for successful login.
 
 **Web View:**
