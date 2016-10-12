@@ -10,6 +10,13 @@ The main aim of this tutorial is to develop a ionic application using **Firebase
 
 This is food app where the login and registration of user is handled using Firebase and all the validations are also handled. Once the user logs in, in the home page the food items list is displayed and the items can be selected. The selected items are added into cart from where the user can checkout the items. The purchase can be done using Netbanking/Credit/Debit. Also in settings page the user can change mobile number, password, email, address etc. The updated details are stored in Firebase, so once again if the user logs in the updated details will be reflected. If the user selects address Geolocation plugin is used to show the exact location on Google maps.
 
+<div align="center">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/Login.png" alt="Android" height=420px width=250px><br/>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/Firebase.png" alt="Android" width=700px height=450px></div>
+<div align="center">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/invalid%20email.png" alt="Android" height=420px width=250px>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/email%20not%20in%20firebase.png" alt="Android" height=420px width=250px hspace="30"></div>
+
 <h3><b><u>YSLOW Testing</u></b></h3>
  
 The webpages are tested in YSLOW. YSlow analyzes web pages and why they're slow based on Yahoo!'s rules for high performance web sites. The grades for individual rules are computed differently depending on the rule. 
