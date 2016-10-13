@@ -87,6 +87,8 @@ ASE Tutorial-7
 
 <a href="http://stackoverflow.com">http://stackoverflow.com</a> 
 
-<a href="https://console.firebase.google.com/">https://console.firebase.google.com/</a>
+<a href="https://console.firebase.google.com/">https://console.firebase.google.com/</a> 
 
 <a href="http://yslow.org/">http://yslow.org/</a>
+
+<a href="http://ngcordova.com/docs/plugins/">http://ngcordova.com/docs/plugins/</a>
