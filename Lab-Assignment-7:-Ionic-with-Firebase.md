@@ -69,7 +69,7 @@ In the **settings** page once the user selects address and clicks on **'Get your
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/Geolocation.png" alt="Android" height=420px width=250px>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/DeleteAdd.png" alt="Android" height=420px width=250px hspace="30"></div>
 
-<h3><b><u>YSLOW Testing</u></b></h3>
+<h3><b><u>Testing and Performance Check</u></b></h3>
  
 The webpages are tested in YSLOW. YSlow analyzes web pages and why they're slow based on Yahoo!'s rules for high performance web sites. The grades for individual rules are computed differently depending on the rule. 
 
@@ -80,7 +80,9 @@ The below are the screen shots for the application.<br/>
 <p><b>2. YSLOW Registration</b></p>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/Yslow%20Reg.png" alt="Android" width=700px height=450px><br/>
 <p><b>3. YSLOW Settings</b></p>
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/YSlow%20Testing.png" alt="Android" width=700px height=450px></div>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/YSlow%20Testing.png" alt="Android" width=700px height=450px><br/>
+<p><b>4. Test Cases</b></p>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/TestCases.png" alt="Android"></div>
 
 <h3><b><u>References</u></b></h3>
 ASE Tutorial-7
