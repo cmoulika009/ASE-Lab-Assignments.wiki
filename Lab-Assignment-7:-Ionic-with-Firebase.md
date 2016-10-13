@@ -47,9 +47,10 @@ In MyCart if **Checkout** is clicked then it will be redirected to InAppBrowser 
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/CHeckout.png" alt="Android" height=420px width=250px>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/CheckoutAddress.png" alt="Android" height=420px width=250px hspace="30"></div>
 <br/>
-In the side-menu if the user clicks on **Settings**, the user profile will be displayed. Here the user can change password, update address and mobile number. If the user updates mobile number and password the same will be stored in **Firebase** as shown below.<br/>
+In the side-menu if the user clicks on **Settings**, the user profile will be displayed. Here the user can change password, update address and mobile number. If the user updates mobile number and password the same will be stored in **Firebase** as shown below. Once the password is updated then the user has to login with updated password, as this is stored in Firebase.<br/>
 <div align="center">
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/Settings.png" alt="Android" height=420px width=250px><br/>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/Settings.png" alt="Android" height=420px width=250px>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/Password%20Reset.png" alt="Android" height=420px width=250px hspace=30><br/>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-7-IonicWithFirebase/Documentation/Telephone.png" alt="Android" width=720px height=450px></div>
 <br/>
 In **settings** page the user can enter new address or update the existing address. This Address details will also be stored in **Firebase**.<br/>
