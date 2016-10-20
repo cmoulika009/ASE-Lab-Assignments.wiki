@@ -52,10 +52,10 @@ In LatLngConverter class using below link Google Maps API is invoked and the JSO
 <p><b><i>maps.googleapis.com/maps/api/geocode/json?latlng=28.6353080,77.2249600&sensor=true</i></b></p>
 <div align="center">
 <p><b>Screen that shows how Google Maps API invocation and JSON parsing</b></p>
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/JavaLat-Addr.jpg" width="800px" height="500px">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/JavaLat-Addr.jpg" width="800px" height="500px"><br/><br/>
 <p><b>Screen that shows the JSON file of Google API</b></p>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/JSONAddress.jpg" width="800px" height="500px">
-</div>
+</div><br/><br/>
 <p><b><i>$scope.cal={"address":data.address,"latitude":data.latitude,"location":data.location,"longitude":data.longitude};</i></b></p>
 <div align="center">
 <p><b>Screen that displays latitude and longitude from address</b></p>
@@ -68,9 +68,9 @@ JUnit is a unit testing framework for Java programming language. JUnit has been 
 In **CalculateTest.java** the expected values are given and the logic class file is invoked from where for given address latitude and longitude is fetched. Using **assertEquals()** the given and extracted values are compared & results are displayed.
 <div align="center">
 <p><b>JUNIT failure scenario for Address to Lat & Long</b></p>
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/JUnitTest-1.jpg" width="800px" height="500px">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/JUnitTest-1.jpg" width="800px" height="500px"><br/><br/>
 <p><b>JUNIT success scenario which gives Lat & Long for given Address</b></p>
-<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/JUnitTest-Failure.jpg" width="800px" height="500px">
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/JUnitTest-Failure.jpg" width="800px" height="500px"><br/><br/>
 <p><b>JUNIT success scenario which gives Address for Lat & Long</b></p>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/JUnitTest-2.jpg" width="800px" height="500px">
 </div>
