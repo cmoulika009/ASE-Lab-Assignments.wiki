@@ -33,7 +33,7 @@ In AddressConverter class using below link Google Maps API is invoked and the JS
 <p><b>Screen that shows how latitude and longitude is passed to JSON Object</b></p>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/JSONScreen2.jpg" width="800px" height="500px">
 </div><br/>
-<p><b><i>$scope.cal={"address":data.address,"latitude":data.latitude,"location":data.location,"longitude":data.longitude};</i></b></p>
+<p><b><i>$scope.cal={"address":data.address,"latitude":data.latitude,"location":data.location, "longitude":data.longitude};</i></b></p>
 <div align="center">
 <p><b>Screen that displays latitude and longitude from address</b></p>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/Screen2.jpg" width="800px" height="500px">
@@ -56,7 +56,7 @@ In LatLngConverter class using below link Google Maps API is invoked and the JSO
 <p><b>Screen that shows the JSON file of Google API</b></p>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/JSONAddress.jpg" width="800px" height="500px">
 </div><br/><br/>
-<p><b><i>$scope.cal={"address":data.address,"latitude":data.latitude,"location":data.location,"longitude":data.longitude};</i></b></p>
+<p><b><i>$scope.cal={"address":data.address,"latitude":data.latitude,"location":data.location, "longitude":data.longitude};</i></b></p>
 <div align="center">
 <p><b>Screen that displays latitude and longitude from address</b></p>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/Screen5.jpg" width="800px" height="500px">
