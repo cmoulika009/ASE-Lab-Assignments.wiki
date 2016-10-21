@@ -8,7 +8,7 @@ The main aim of this tutorial is to develop a application with atleast two REST 
 
 <h3><b><u>Softwares/Tools Used</u></b></h3>
 
-Eclipse,Java,WebStorm,JSP,HTML,CSS,Bootstrap,Tomcat Server
+Eclipse,Java,WebStorm,JSP,HTML,CSS,Bootstrap,Tomcat Server,Mongo DB
 
 <h3><b><u>Implementation of REST Services</u></b></h3>
 
@@ -75,9 +75,16 @@ In **CalculateTest.java** the expected values are given and the logic class file
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-8-RESTCloudApp/Documentation/JUnitTest-2.jpg" width="800px" height="500px">
 </div>
 
+<h3><b><u>MONGO DB CRUD Operations</u></b></h3>
+The below link contains the CRUD operations that are performed using Mongo DB
+
+<a href="https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/MONGO-CRUD-OPERATIONS">https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/MONGO-CRUD-OPERATIONS</a>
+
 <h3><b><u>References</u></b></h3>
 ASE Tutorial 8
 
 <a href="http://stackoverflow.com">http://stackoverflow.com</a> 
 
 <a href="http://www.tutorialspoint.com/junit/">http://www.tutorialspoint.com/junit/</a> 
+
+<a href="https://mlab.com">https://mlab.com</a> 
