@@ -36,11 +36,19 @@ The two API's that are used here to perform Mashup are **_Alchemy News API_** an
 
 In the home page search button the user enter few keywords of news they are interested in. This information is sent to the **_Alchemy API_** which checks the news articles that are related to these keywords and returns the titles to those articles. The news titles are then parsed and inserted into **_Spotify API_** that finds songs with titles that match to each and every word in the news titles.
 
+The below is the API URL to which the keyword is parsed and the top news is fetched.
+
+<u>https://gateway-a.watsonplatform.net/calls/data/GetNews?outputMode=json&start=now-1d&end=now&count=5&q.enriched.url.enrichedTitle.keywords.keyword.text=searchkey&return=enriched.url.url,enriched.url.title&apikey=secretkey</u> (secretkey: client_id ; searchkey: keyword entered in search)
+
 For example, if the users gives keyword 'heart' and click on **Go** button then this keyword is sent to Alchemy API to fetch all the headlines related it. The fetched headlines are displayed in the text-area as show below.
 
 ![News Search](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/News%20Alchemy.jpg)
 
 The data is sent to Spotify API which reads every word in the headlines and returns the songs along with album name,artist etc. as shown below.
+
+The below is the spotify API URL to which each and every word from news is sent and music album is fetched as response.
+
+<u>https://api.spotify.com/v1/search?type=track&limit=10&q=track:keyword</u> (keyword: words that are fetched from Alchemy News)
 
 ![Music](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Spotify%20Results.jpg)
 
@@ -50,6 +58,6 @@ To add these suggested songs into Spotify playlist then the user has to click on
 
 ![Spotify Login](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Spotify%20Login.jpg)
 
-* If the user logged in successfully then the displayed playlist will be added in Spotify.
+If the user logged in successfully then the displayed playlist will be added in Spotify.
 
 ![SDone](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Spotify%20playlist.jpg)
