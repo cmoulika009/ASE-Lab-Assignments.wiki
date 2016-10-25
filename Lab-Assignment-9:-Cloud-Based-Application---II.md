@@ -5,6 +5,10 @@
 <h3><b><u>Objective</u></b></h3>
 
 <h4><u>Mashup Application:</u></h4>
+![Server](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Start%20Server.jpg)
+
+![Client](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Client%20Index.jpg)
+
 * Once the user is logged in successfully he will be redirected to home page.
 
 ![Home](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Spotify%20Home.jpg)
