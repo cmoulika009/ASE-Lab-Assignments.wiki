@@ -8,7 +8,7 @@ The main aim of this tutorial is to create a Private REST service that is Mashup
 The API's which are used for Mash up are **Spofity API** and **Alchemy Data News API**.
 
 <h3><b><u>Software/Tools Used</u></b></h3>
-Webstorm, Angular JS, Node JS, HTML, CSS
+Webstorm, Angular JS, Node JS, HTML, CSS, Bootstrap
 
 <h3><b><u>API's Used</u></b></h3>
 Alchemy News API: Highly targeted search, trend analysis and historical access to news and blog content.
@@ -61,3 +61,16 @@ To add these suggested songs into Spotify playlist then the user has to click on
 If the user logged in successfully then the displayed playlist will be added in Spotify.
 
 ![SDone](https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Spotify%20playlist.jpg)
+
+<h3><b><u>References</u></b></h3>
+ASE Tutorial-9
+
+<a href="http://stackoverflow.com">http://stackoverflow.com</a> 
+
+<a href="http://getbootstrap.com/">http://getbootstrap.com/</a>
+
+<a href="https://developer.spotify.com/web-api/">https://developer.spotify.com/web-api/</a>
+
+<a href="http://www.alchemyapi.com/api/newsapi">http://www.alchemyapi.com/api/newsapi</a>
+
+<a href="https://www.youtube.com/watch?v=fPKzsPac_OU">https://www.youtube.com/watch?v=fPKzsPac_OU</a>
