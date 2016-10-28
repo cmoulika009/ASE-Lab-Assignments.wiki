@@ -23,7 +23,7 @@ The application is about creating Private REST Service using Mash up of two publ
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Client%20Index.jpg">
 </div>
 
-Once the server is started and 'http://127.0.0.1:8081/index.html' is called the below login page is displayed to enter valid user details. Once the user is logged in successfully he will be redirected to home page.
+Once the server is started, index.html has to be executed which displays below login page where the user has to enter valid details. Once the user is logged in successfully he will be redirected to home page.
 
 <div align="center">
 <p><b>Login Page</b></p>
