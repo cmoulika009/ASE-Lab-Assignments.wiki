@@ -64,6 +64,15 @@ The below is the spotify API URL to which each and every word from news is sent 
 
 <u>https://api.spotify.com/v1/search?type=track&limit=10&q=track:keyword</u> (keyword: words that are fetched from Alchemy News)
 
+* Private Rest API Call for Spotify API
+<div align="center">
+<p><b>Spotify API invocation from Private Rest</b></p>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Spotify%20JSON%20Parser.jpg">
+<p><b>JSON Output</b></p>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Spotify%20JSON.jpg"><br/>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Spotify%20JSON%20Parser2.jpg">
+</div>
+
 <div align="center">
 <p><b>Based on words Music Library is returned using Spotify API</b></p>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Spotify%20Results.jpg">
