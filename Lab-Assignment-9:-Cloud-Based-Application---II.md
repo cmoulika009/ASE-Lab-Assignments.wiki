@@ -25,7 +25,7 @@ The application is about creating Private REST Service using Mash up of two publ
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Start%20Server.jpg"><br/>
 <p><b>Client.js which starts index.html and handles callback responses</b></p>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Client%20Index.jpg">
-</div><br/><br/>
+</div><br/>
 Once the server is started, index.html has to be executed which displays below login page where the user has to enter valid details. Once the user is logged in successfully he will be redirected to home page.
 
 <div align="center">
@@ -43,13 +43,21 @@ The below is the API URL to which the keyword is parsed and the top news is fetc
 
 <u>https://gateway-a.watsonplatform.net/calls/data/GetNews?outputMode=json&start=now-1d&end=now&count=5&q.enriched.url.enrichedTitle.keywords.keyword.text=searchkey&return=enriched.url.url,enriched.url.title&apikey=secretkey</u> (secretkey: client_id ; searchkey: keyword entered in search)
 
+* Private Rest API Call for Alchemy News API
+<div align="center">
+<p><b>Alchemy News API invocation from Private Rest</b></p>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/AlchemyJSON%20Code.jpg">
+<p><b>JSON Output for the word search 'India'</b></p>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Capture.JPG"><br/>
+<img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/JSONParser.jpg">
+</div>
+
 For example, if the users gives keyword 'heart' and click on **Go** button then this keyword is sent to Alchemy API to fetch all the headlines related it. The fetched headlines are displayed in the text-area as show below.
 
 <div align="center">
 <p><b>Word Search to get top News from Alchemy API</b></p>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/News%20Alchemy.jpg">
-</div>
-
+</div><br/><br/>
 The data is sent to Spotify API which reads every word in the headlines and returns the songs along with album name,artist etc. as shown below.
 
 The below is the spotify API URL to which each and every word from news is sent and music album is fetched as response.
@@ -59,8 +67,7 @@ The below is the spotify API URL to which each and every word from news is sent 
 <div align="center">
 <p><b>Based on words Music Library is returned using Spotify API</b></p>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Spotify%20Results.jpg">
-</div>
-
+</div><br/><br/>
 To add these suggested songs into Spotify playlist then the user has to click on **_Create Spotify Playlist from suggested list_** button which will be redirected to Spotify login page.
 
 <div align="center">
@@ -69,8 +76,7 @@ To add these suggested songs into Spotify playlist then the user has to click on
 
 <p><b>Spotify Login In Page to Add Playlist</b></p>
 <img src="https://github.com/cmoulika009/ASE-Lab-Assignments/blob/master/Lab-9-Cloud-Based-App-II/Documentation/Spotify%20Login.jpg">
-</div>
-
+</div><br/><br/>
 If the user logged in successfully then the displayed playlist will be added in Spotify.
 
 <div align="center">
