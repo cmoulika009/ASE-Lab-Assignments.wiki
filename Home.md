@@ -18,16 +18,25 @@ Tutorial 2:
 * Wiki Link: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/ASE-Lab-Assignment-2
 
 Tutorial 3: 
-Wiki Link: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/ASE-Lab-Assignment-3
+* Wiki Link: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/ASE-Lab-Assignment-3
 
-Lab 4: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/ASE-Lab-Assignment-4-:-Android-Application
+Tutorila 4: 
+* Wiki Link: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/ASE-Lab-Assignment-4-:-Android-Application
 
-Lab 5: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/ASE-Lab-Assignment-5:-Ionic-Framework
+Tutorial 5: 
+* Wiki Link: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/ASE-Lab-Assignment-5:-Ionic-Framework
 
-Lab 6: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/ASE-Lab-Assignment-6-:-Android-Application-Image-and-Maps
+Tutorial 6: 
+* Wiki Link: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/ASE-Lab-Assignment-6-:-Android-Application-Image-and-Maps
 
-Lab 7: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/Lab-Assignment-7:-Ionic-with-Firebase
+Tutorial 7: 
+* Wiki Link: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/Lab-Assignment-7:-Ionic-with-Firebase
 
-Lab 8: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/Lab-Assignment-8:-Cloud-Rest-App
+Tutorial 8: 
+* Wiki Link: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/Lab-Assignment-8:-Cloud-Rest-App
 
-Lab 9: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/Lab-Assignment-9:-Cloud-Based-Application---II
+Tutorial 9: 
+* Wiki Link: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/Lab-Assignment-9:-Cloud-Based-Application---II
+
+Tutorial 10:
+* Wiki Link: https://github.com/cmoulika009/ASE-Lab-Assignments/wiki/Lab-Assignment-10:-Mongo-CRUD-Operation-with-Amazon-AWS
